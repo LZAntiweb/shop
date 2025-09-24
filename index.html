@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Shop 🛒</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>My Web Shop 🛒</h1>
+    <div class="header-right">
+      <input type="text" id="search-input" placeholder="Search products... 🔍">
+      <select id="sort-select">
+        <option value="">Sort by</option>
+        <option v  lue="price-asc">Price: Low → High</option>
+        <option value="price-desc">Price: High → Low</option>
+        <option value="name">Name: A → Z</option>
+      </select>
+      <button id="open-cart">Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Product Grid -->
+  <main>
+    <section class="product-grid" id="product-list"></section>
+
+    <!-- Pagination -->
+    <div id="pagination" class="pagination">
+      <button id="prev-page">Previous</button>
+      <span id="page-info">Page 1</span>
+      <button id="next-page">Next</button>
+    </div>
+  </main>
+
+  <!-- Cart Sidebar -->
+  <aside id="cart">
+    <button id="close-cart">Close ✖</button>
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: $<span id="cart-total">0.00</span></p>
+    <button id="clear-cart">Clear Cart</button>
+  </aside>
+
+  <!-- Cart Overlay -->
+  <div id="cart-overlay"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

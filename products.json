@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "🧢 Baseball Cap Nike",
+    "price": 90,
+    "description": "A stylish cap to keep the sun off your face.",
+    "image": "https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/c2ce4de4-a2b3-4a83-9a7c-fba9137544e8/U+NK+CLUB+CAP+U+CB+SWSH+L.png"
+  },
+  {
+    "id": 2,
+    "name": "👕 Nike Tech Hoodie",
+    "price": 105,
+    "description": "A comfortable tech hoodie for everyday wear.",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1724885474869_b1059b45-152e-43b5-a7c3-6f8a6c20a1a9_540x.png?v=1726262679"
+  },
+  {
+    "id": 3,
+    "name": "👟 Jordan 4 Retro",
+    "price": 400,
+    "description": "Trendy sneakers for sports or casual outings.",
+    "image": "https://images.complex.com/complex/image/upload/v1723825917/sanity-new/sub-buzz-4799-1715696050-1-136774113.jpg"
+  },
+  {
+    "id": 4,
+    "name": "👟 Nike Air Max 270",
+    "price": 650,
+    "description": "Nike Air Max 95 SP Corteiz Aegean Storm.",
+    "image": "https://cdn.shopify.com/s/files/1/0280/7070/7271/files/Nike-Air-Max-95-SP-Corteiz-Aegean-Storm-Product.webp?v=1727399577&width=300"
+  },
+  {
+    "id": 5,
+    "name": "Jordan 4",
+    "price": 399,
+    "description": "Jordan 4 Retro University Blue.",
+    "image": "https://store.yankeekicks.com/cdn/shop/products/mplr2bpumcyop7t9dpx7_080a2e2d-664c-4dd4-b1c8-b1bf597c8b41_720x.png?v=1648490409"
+  },
+  {
+    "id": 6,
+    "name": "👕 Jordan Hoodie",
+    "price": 199.00,
+    "description": "Jordan x Travis Scott Pullover Hoodie Palomino",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1722867161825_download-54_360x.jpg?v=1726273371"
+  },
+  {
+    "id": 7,
+    "name": "👟 Nike Running Shoes",
+    "price": 249.99,
+    "description": "Nike Air More Uptempo",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/img01_5cad5997-481e-45e7-b1b1-3d99f57a8424_720x.jpg?v=1714492382"
+  },
+  {
+    "id": 8,
+    "name": "Jordan 4 ",
+    "price": 650.00,
+    "description": "Jordan 4 Retro White Thunder",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1724435448753_Screenshot_202024-08-23_20at_201.50.40_E2_80_AFPM_204f36ca-934f-4135-b2f7-8c2055987d47_720x.png?v=1726709938"
+  },
+  {
+    "id": 9,
+    "name": "Nike Air Max 90",
+    "price": 2745.00,
+    "description": "Classic snapback cap with breathable fabric.",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/Nike-Air-Max-90-Off-White-Product_720x.webp?v=1726270739"
+  },
+  {
+    "id": 10,
+    "name": "Air Jordan 4 ",
+    "price": 425.00,
+    "description": "Air Jordan 4 Rare Air.",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1756653723002_Screenshot_202025-08-31_20at_2011.21.29_E2_80_AFAM_3ee010ab-3b4b-4222-86e1-f6498f6366ed_900x.png?v=1756653797"
+  },
+  {
+    "id": 11,
+    "name": "Jordan 1 Low Yankeekicks",
+    "price": 3750.00,
+    "description": "Jordan 1 Low Yankeekicks x Johnnyskicks Miami Beach 2.0",
+    "image": "https://store.yankeekicks.com/cdn/shop/products/WhatsAppImage2023-05-25at8.26.14AM_f5b4c09c-b978-485c-9693-a2b9adf78e25_540x.jpg?v=1693229246"
+  },
+  {
+    "id": 12,
+    "name": "Hellstar Records",
+    "price": 500.00,
+    "description": "Hellstar Records LongSleeve T-Shirt",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1758046179834_IMG_0061_1296x_bd6a0af3-d504-4315-b287-647acd2ba977_540x.webp?v=1758046906"
+  },
+  {
+    "id": 13,
+    "name": "Fear of God Essentials Knit Pullover Hoodie",
+    "price": 250.00,
+    "description": "Fear of God Essentials Knit Pullover Hoodie (SS21) Dark Heather Oatmeal",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1757444897372_Screenshot_202025-09-09_20at_203.08.08_E2_80_AFPM_460x.png?v=1757523080"
+  },
+  {
+    "id": 14,
+    "name": "ASICS Gel-Kayano",
+    "price": 65,
+    "description": "ASICS Gel-Kayano 14 White Graphite Grey",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1756655669725_Screenshot_202025-08-31_20at_2011.53.36_E2_80_AFAM_900x.png?v=1756655803"
+  },
+  {
+    "id": 15,
+    "name": "Corteiz Lundun 33 Jersey",
+    "price": 399.00,
+    "description": "Corteiz Lundun 33 Jersey Blue (Knicks)",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1756490980758_IMG_0302-removebg-preview_09c1471b-4b92-4ae6-894b-50dec593e98b_460x.png?v=1756491581"
+  },
+  {
+    "id": 16,
+    "name": "Fear of God Essentials",
+    "price": 200.00,
+    "description": "Fear of God Essentials Fleece Hoodie (FW24) Black",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1756413678390_download-3_e1671205-29fc-4fb4-b676-3a55928d3ccf.jpg?v=1757526692"
+  },
+  {
+    "id": 17,
+    "name": "Pop Mart Labubu",
+    "price": 175.00,
+    "description": "Pop Mart Labubu The Monsters Fall In Wild Vinyl Plush Pendant",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1756397479931_download-1.jpg?v=1756397678"
+  },
+  {
+    "id": 18,
+    "name": "Stussy Double",
+    "price": 125.00,
+    "description": "Stussy Double Dragon Tee Pigment Dyed 'Black'.",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1755705155821_Screenshot_202025-08-20_20at_2011.51.43_E2_80_AFAM_720x.png?v=1755705313"
+  },
+  {
+    "id": 19,
+    "name": "adidas Yeezy 700 V3",
+    "price": 359.00,
+    "description": "adidas Yeezy 700 V3",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/img01_9823c21c-dde8-4693-b98c-f322da066507_720x.jpg?v=1755122373"
+  },
+  {       
+    "id": 20,
+    "name": "drew house ",
+    "price": 110.00,
+    "description": "drew house mascot hoodie gld/ylw",
+    "image": "https://store.yankeekicks.com/cdn/shop/files/1754333412609_drew_20hoodie_20golden_20yellow_360x.webp?v=1754501025"
+  }
+]
